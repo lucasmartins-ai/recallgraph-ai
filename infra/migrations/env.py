@@ -1,7 +1,7 @@
 import asyncio
+import sys
 from logging.config import fileConfig
 from pathlib import Path
-import sys
 
 from alembic import context
 from sqlalchemy import pool
@@ -13,8 +13,8 @@ API_PATH = ROOT / "apps" / "api"
 if str(API_PATH) not in sys.path:
     sys.path.insert(0, str(API_PATH))
 
-from recallgraph_api.models import Base  # noqa: E402
-from recallgraph_api.settings import get_settings  # noqa: E402
+from recallgraph_api.models import Base
+from recallgraph_api.settings import get_settings
 
 config = context.config
 
